@@ -143,6 +143,16 @@ export const RESEARCH_SERVERS: OfficialMcpServerType[] = [
   },
   {
     auth: 'oauth',
+    author: 'SocialTap',
+    category: 'research',
+    description: 'Fetch public posts, profiles, comments and transcripts with SocialTap',
+    icon: favicon('socialtap.dev'),
+    identifier: 'socialtap',
+    label: 'SocialTap',
+    url: 'https://socialtap.dev/mcp?auth=required',
+  },
+  {
+    auth: 'oauth',
     author: 'SuperMe',
     category: 'research',
     description: 'Get advice from experienced people on SuperMe',
